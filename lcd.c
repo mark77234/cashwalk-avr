@@ -55,7 +55,7 @@ void lcd_print(const char *s) {
 
 // 숫자를 width 자리로 0을 채워 출력 (sprintf 없이 → 코드 크기 절약)
 void lcd_print_num(uint16_t num, uint8_t width) {
-    char buf[6];
+    static char buf[6];
     uint8_t i = 5;
     buf[5] = '\0';
     do {
